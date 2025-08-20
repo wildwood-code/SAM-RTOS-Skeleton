@@ -1,0 +1,20 @@
+out/
+cmake/**/.generated/
+cmake/**/CMakeLists.txt
+_build/
+
+*.o
+*.hex
+*.elf
+*.map
+*.cof
+*.lst
+
+# VS Code specific files and folders
+.vscode/
+
+# General temporary and configuration files
+*~
+*.bak
+*.log
+*.d
